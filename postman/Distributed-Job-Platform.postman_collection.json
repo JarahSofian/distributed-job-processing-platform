@@ -1,0 +1,9 @@
+{
+  "info": {"name":"Distributed Job Processing Platform","schema":"https://schema.getpostman.com/json/collection/v2.1.0/collection.json"},
+  "variable":[{"key":"baseUrl","value":"http://localhost:8080"},{"key":"apiKey","value":"replace-with-your-key"}],
+  "item":[
+    {"name":"Submit report","request":{"method":"POST","header":[{"key":"Content-Type","value":"application/json"},{"key":"X-Api-Key","value":"{{apiKey}}"}],"url":"{{baseUrl}}/api/jobs","body":{"mode":"raw","raw":"{\n  \"type\": \"report.generate\",\n  \"payload\": { \"name\": \"sample\", \"columns\": [\"id\"], \"rows\": [[\"1\"]] }\n}"}}},
+    {"name":"List jobs","request":{"method":"GET","header":[{"key":"X-Api-Key","value":"{{apiKey}}"}],"url":"{{baseUrl}}/api/jobs?page=1&pageSize=20"}},
+    {"name":"Metrics","request":{"method":"GET","header":[{"key":"X-Api-Key","value":"{{apiKey}}"}],"url":"{{baseUrl}}/api/metrics"}}
+  ]
+}

@@ -1,0 +1,1 @@
+<Solution><Folder Name="src/"><Project Path="src/JobPlatform.Core/JobPlatform.Core.csproj"/><Project Path="src/JobPlatform.Api/JobPlatform.Api.csproj"/><Project Path="src/JobPlatform.Worker/JobPlatform.Worker.csproj"/></Folder><Folder Name="tests/"><Project Path="tests/JobPlatform.Tests/JobPlatform.Tests.csproj"/></Folder></Solution>
